@@ -9,10 +9,11 @@ void main() {
     MaterialApp(
       theme: ThemeData(
         useMaterial3: true,
-        colorSchemeSeed: Colors.green,
+        colorSchemeSeed: const Color.fromARGB(255, 1, 60, 108),
         scaffoldBackgroundColor: Colors.white,
       ),
       home: HomePage(),
+      debugShowCheckedModeBanner: false,
     ),
   );
 }
@@ -45,7 +46,10 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(elevation: 12, title: Text(_titles[_selectedIndex])),
-      body: _pages[_selectedIndex],
+      body: Padding(
+        padding: const EdgeInsets.all(10.0),
+        child: _pages[_selectedIndex],
+      ),
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
           border: Border(
