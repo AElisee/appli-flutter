@@ -29,10 +29,9 @@ class StateMessagePage extends State<MessagePage> {
           ElevatedButton(
             onPressed: () => {
               setState(() {
-                _backgroundColor =
-                    _backgroundColor == Colors.white
-                        ? Colors.blue
-                        : Colors.white;
+                _backgroundColor = _backgroundColor == Colors.white
+                    ? Colors.blue
+                    : Colors.white;
               }),
             },
             style: ElevatedButton.styleFrom(
